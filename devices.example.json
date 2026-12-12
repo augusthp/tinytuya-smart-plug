@@ -1,0 +1,9 @@
+[
+  {
+    "name": "Smart Plug",
+    "id": "YOUR_DEVICE_ID",
+    "key": "YOUR_LOCAL_KEY",
+    "ip": "192.168.1.XX",
+    "version": "3.4"
+  }
+]

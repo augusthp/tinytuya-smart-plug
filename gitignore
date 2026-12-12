@@ -1,0 +1,13 @@
+devices.json
+tinytuya.json
+snapshot.json
+tuya-raw.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# macOS
+.DS_Store
